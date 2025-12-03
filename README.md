@@ -1,16 +1,18 @@
-## Hi there 👋
+### Hello hello 🫐
 
-<!--
-**janeirosan/janeirosan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Rio, a designer based in Brazil. I mostly work with interface design and front-end stuff.
+After getting acquainted with the basics, I've familiarized myself with Tailwind and Vue. I use Figma for basically anything I can imagine, and have been learning Framer as a lowcode tool.
 
-Here are some ideas to get you started:
+---
+### Tools & WIPs
+- Tailwind, Vue
+- Learning Astro 🚀
+- Figma, Framer, Affinity Photo/Designer
+- Currently working on a mobile-first portfolio site
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+### More about me
+- 🦈 I love animals, domestic or otherwise
+- 🎮 Gaming is my main hobby
+- 🎻 I have been learning the violin
+- 🍵 Tea over coffee always
