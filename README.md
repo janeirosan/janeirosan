@@ -6,7 +6,7 @@ After getting acquainted with the basics, I've familiarized myself with Tailwind
 ---
 ### Tools & WIPs
 - Tailwind, Vue
-- Learning Astro 🚀
+- Learning Astro 🚀 and React ⚛️
 - Figma, Framer, Affinity Photo/Designer
 - Currently working on a mobile-first portfolio site
 
